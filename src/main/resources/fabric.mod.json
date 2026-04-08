@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "grapplinghook",
+  "version": "1.0.0",
+  "name": "Grappling Hook",
+  "description": "Adds a Grappling Hook item that lets you swing around like Spider-Man!",
+  "authors": ["ali77sina"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/grapplinghook/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.orca.grapplinghook.GrapplingHookMod"],
+    "client": ["com.orca.grapplinghook.GrapplingHookModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
